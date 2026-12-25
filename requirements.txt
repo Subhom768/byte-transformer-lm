@@ -1,0 +1,8 @@
+torch
+numpy
+pandas
+pyarrow
+matplotlib
+scipy
+huggingface_hub
+jupyterlab
